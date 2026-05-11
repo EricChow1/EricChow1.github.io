@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# JetBrains IDE
+.idea/
+
+# Claude Code
+.claude/
+
+# LaTeX build artifacts (in case you compile here later)
+*.aux
+*.log
+*.out
+*.synctex.gz
